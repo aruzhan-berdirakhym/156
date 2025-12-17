@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Exam Tasks 09–20 (All in One)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f7f7f7; color: #222; }
+    header { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #ddd; padding: 14px 16px; z-index: 10; }
+    header h1 { margin: 0 0 8px; font-size: 18px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; }
+    nav a {
+      display: inline-block; padding: 6px 10px; background: #0288d1; color: #fff; text-decoration: none;
+      border-radius: 6px; font-size: 13px;
+    }
+    nav a:hover { opacity: 0.9; }
+    main { max-width: 980px; margin: 18px auto; padding: 0 14px 40px; }
+    section { background: #fff; border: 1px solid #e6e6e6; border-radius: 10px; padding: 16px; margin: 14px 0; }
+    section h2 { margin: 0 0 12px; color: #0288d1; font-size: 18px; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    input, textarea, select, button {
+      padding: 10px; border: 1px solid #ccc; border-radius: 8px; font-size: 14px;
+    }
+    button { background: #0288d1; color: #fff; border: none; cursor: pointer; }
+    button:hover { background: #0277bd; }
+    .small { font-size: 13px; color: #555; margin-top: 6px; }
+    .out { margin-top: 10px; padding: 10px; background: #f2f6f8; border-radius: 8px; white-space: pre-wrap; }
+    ul { margin: 10px 0 0; }
+    code { background: #f1f1f1; padding: 2px 6px; border-radius: 6px; }
+    #swTime { font-size: 28px; margin: 10px 0; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Exam Tasks 09–20 (All in One HTML)</h1>
+    <nav>
+      <a href="#t09">Task 09</a>
+      <a href="#t10">Task 10</a>
+      <a href="#t11">Task 11</a>
+      <a href="#t12">Task 12</a>
+      <a href="#t13">Task 13</a>
+      <a href="#t14">Task 14</a>
+      <a href="#t15">Task 15</a>
+      <a href="#t16">Task 16</a>
+      <a href="#t17">Task 17</a>
+      <a href="#t18">Task 18</a>
+      <a href="#t19">Task 19</a>
+      <a href="#t20">Task 20</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Task 09 -->
+    <section id="t09">
+      <h2>Task 09: Find the 10th Character (Popup Input)</h2>
+      <div class="row">
+        <button id="t09Btn">Enter Text</button>
+      </div>
+      <p class="small">Uses <code>prompt</code> and shows result in <code>alert</code>.</p>
+      <div class="out" id="t09Out">Output will appear here (optional).</div>
+    </section>
+
+    <!-- Task 10 -->
+    <section id="t10">
+      <h2>Task 10: Store and Display Values Using a Loop</h2>
+      <div class="row">
+        <button id="t10Btn">Enter 5 Values (Popup)</button>
+      </div>
+      <ul id="t10List"></ul>
+    </section>
+
+    <!-- Task 11 -->
+    <section id="t11">
+      <h2>Task 11: Calculator Function (+, -, *, /)</h2>
+      <div class="row">
+        <button id="t11Btn">Run Calculator (Popup)</button>
+      </div>
+      <div class="out" id="t11Out">Result will appear here (optional).</div>
+    </section>
+
+    <!-- Task 12 -->
+    <section id="t12">
+      <h2>Task 12: Add Two Numbers Using a Function</h2>
+      <div class="row">
+        <input id="t12A" type="number" placeholder="Number A" />
+        <input id="t12B" type="number" placeholder="Number B" />
+        <button id="t12Btn">Add</button>
+      </div>
+      <div class="out" id="t12Out"></div>
+    </section>
+
+    <!-- Task 13 -->
+    <section id="t13">
+      <h2>Task 13: Subtract Two Numbers Using a Function</h2>
+      <div class="row">
+        <input id="t13A" type="number" placeholder="Number A" />
+        <input id="t13B" type="number" placeholder="Number B" />
+        <button id="t13Btn">Subtract</button>
+      </div>
+      <div class="out" id="t13Out"></div>
+    </section>
+
+    <!-- Task 14 -->
+    <section id="t14">
+      <h2>Task 14: Allow Only a 10-digit Mobile Number (Popup)</h2>
+      <div class="row">
+        <button id="t14Btn">Enter Mobile Number</button>
+      </div>
+      <div class="out" id="t14Out">Valid/invalid message will appear here (optional).</div>
+    </section>
+
+    <!-- Task 15 -->
+    <section id="t15">
+      <h2>Task 15: Detect Whether Inputs Are Numbers or Strings (Popup)</h2>
+      <div class="row">
+        <button id="t15Btn">Test Inputs</button>
+      </div>
+      <div class="out" id="t15Out"></div>
+    </section>
+
+    <!-- Task 16 -->
+    <section id="t16">
+      <h2>Task 16: Validate That Input Contains Only Numbers</h2>
+      <div class="row">
+        <input id="t16Input" placeholder="Digits only (example: 12345)" />
+        <button id="t16Btn">Validate</button>
+      </div>
+      <div class="out" id="t16Out"></div>
+    </section>
+
+    <!-- Task 17 -->
+    <section id="t17">
+      <h2>Task 17: Create a Person Object (name, age, gender)</h2>
+      <div class="row">
+        <button id="t17Btn">Create Person (Popup)</button>
+      </div>
+      <div class="out" id="t17Out"></div>
+    </section>
+
+    <!-- Task 18 -->
+    <section id="t18">
+      <h2>Task 18: Display Person Object Values on the Webpage</h2>
+      <div class="row">
+        <input id="t18Name" placeholder="Name" />
+        <input id="t18Age" type="number" placeholder="Age" />
+        <input id="t18Gender" placeholder="Gender" />
+        <button id="t18Btn">Show Person</button>
+      </div>
+      <div class="out" id="t18Out"></div>
+    </section>
+
+    <!-- Task 19 -->
+    <section id="t19">
+      <h2>Task 19: Stopwatch (setInterval) — Start / Pause / Stop / Reset</h2>
+      <div id="swTime">00:00:00.000</div>
+      <div class="row">
+        <button id="swStart">Start</button>
+        <button id="swPause">Pause</button>
+        <button id="swStop">Stop</button>
+        <button id="swReset">Reset</button>
+      </div>
+      <p class="small">Uses <code>setInterval</code> for timing.</p>
+    </section>
+
+    <!-- Task 20 -->
+    <section id="t20">
+      <h2>Task 20: Change Background Color on Button Click</h2>
+      <div class="row">
+        <button id="t20Btn">Change Background</button>
+        <button id="t20Reset">Reset Background</button>
+      </div>
+      <div class="out" id="t20Out">Click the button to change the page background color.</div>
+    </section>
+
+  </main>
+
+  <script>
+    // -------------------------
+    // Task 09: 10th character
+    // -------------------------
+    document.getElementById("t09Btn").addEventListener("click", () => {
+      const s = prompt("Enter text (at least 10 characters):");
+      if (s === null) return;
+
+      if (s.length < 10) {
+        alert("Need at least 10 characters.");
+        document.getElementById("t09Out").textContent = "Need at least 10 characters.";
+      } else {
+        const ch = s.charAt(9);
+        alert(`The 10th character is: ${ch}`);
+        document.getElementById("t09Out").textContent = `The 10th character is: ${ch}`;
+      }
+    });
+
+    // ----------------------------------------
+    // Task 10: Store and display using a loop
+    // ----------------------------------------
+    document.getElementById("t10Btn").addEventListener("click", () => {
+      const values = [];
+      for (let i = 0; i < 5; i++) {
+        const v = prompt(`Enter value ${i + 1} of 5:`);
+        if (v === null) return;
+        values.push(v);
+      }
+
+      const ul = document.getElementById("t10List");
+      ul.innerHTML = "";
+      for (let i = 0; i < values.length; i++) {
+        const li = document.createElement("li");
+        li.textContent = `Index ${i}: ${values[i]}`;
+        ul.appendChild(li);
+      }
+    });
+
+    // -------------------------
+    // Task 11: Calculator
+    // -------------------------
+    function calculate(a, b, op) {
+      switch (op) {
+        case "+": return a + b;
+        case "-": return a - b;
+        case "*": return a * b;
+        case "/":
+          if (b === 0) return "Error: Division by zero";
+          return a / b;
+        default:
+          return "Error: Invalid operator";
+      }
+    }
+
+    document.getElementById("t11Btn").addEventListener("click", () => {
+      const aRaw = prompt("Enter the first number:");
+      if (aRaw === null) return;
+
+      const bRaw = prompt("Enter the second number:");
+      if (bRaw === null) return;
+
+      const op = prompt("Choose an operator: +  -  *  /");
+      if (op === null) return;
+
+      const a = Number(aRaw);
+      const b = Number(bRaw);
+
+      if (Number.isNaN(a) || Number.isNaN(b)) {
+        alert("Invalid number input.");
+        document.getElementById("t11Out").textContent = "Invalid number input.";
+        return;
+      }
+
+      const res = calculate(a, b, op.trim());
+      alert(`Result: ${res}`);
+      document.getElementById("t11Out").textContent = `Result: ${res}`;
+    });
+
+    // -------------------------
+    // Task 12: Add function
+    // -------------------------
+    function add(a, b) { return a + b; }
+
+    document.getElementById("t12Btn").addEventListener("click", () => {
+      const a = Number(document.getElementById("t12A").value);
+      const b = Number(document.getElementById("t12B").value);
+
+      if (Number.isNaN(a) || Number.isNaN(b)) {
+        document.getElementById("t12Out").textContent = "Please enter valid numbers.";
+        return;
+      }
+
+      document.getElementById("t12Out").textContent = `Sum = ${add(a, b)}`;
+    });
+
+    // -------------------------
+    // Task 13: Subtract function
+    // -------------------------
+    function subtract(a, b) { return a - b; }
+
+    document.getElementById("t13Btn").addEventListener("click", () => {
+      const a = Number(document.getElementById("t13A").value);
+      const b = Number(document.getElementById("t13B").value);
+
+      if (Number.isNaN(a) || Number.isNaN(b)) {
+        document.getElementById("t13Out").textContent = "Please enter valid numbers.";
+        return;
+      }
+
+      document.getElementById("t13Out").textContent = `Difference = ${subtract(a, b)}`;
+    });
+
+    // -----------------------------------------
+    // Task 14: 10-digit mobile number validation
+    // -----------------------------------------
+    document.getElementById("t14Btn").addEventListener("click", () => {
+      while (true) {
+        const m = prompt("Enter a 10-digit mobile number:");
+        if (m === null) return;
+
+        if (/^\d{10}$/.test(m.trim())) {
+          alert("Valid mobile number: " + m.trim());
+          document.getElementById("t14Out").textContent = "Valid mobile number: " + m.trim();
+          return;
+        }
+        alert("Invalid input. Please enter exactly 10 digits.");
+      }
+    });
+
+    // -----------------------------------------
+    // Task 15: Detect numeric or string (popup)
+    // -----------------------------------------
+    function classify(input) {
+      const t = input.trim();
+      if (t === "") return "empty";
+      return /^-?\d+(\.\d+)?$/.test(t) ? "number" : "string";
+    }
+
+    document.getElementById("t15Btn").addEventListener("click", () => {
+      const a = prompt("Enter the first input:");
+      if (a === null) return;
+
+      const b = prompt("Enter the second input:");
+      if (b === null) return;
+
+      const ca = classify(a);
+      const cb = classify(b);
+
+      const result =
+        (ca === "number" && cb === "number") ? "Both are numeric" :
+        (ca === "string" && cb === "string") ? "Both are strings" :
+        "Mixed types";
+
+      document.getElementById("t15Out").textContent =
+        `Input 1: "${a}" => ${ca}\nInput 2: "${b}" => ${cb}\n\nResult: ${result}`;
+    });
+
+    // -----------------------------------------
+    // Task 16: Validate only numbers
+    // -----------------------------------------
+    document.getElementById("t16Btn").addEventListener("click", () => {
+      const s = document.getElementById("t16Input").value.trim();
+
+      if (s === "") {
+        document.getElementById("t16Out").textContent = "Please enter something.";
+        return;
+      }
+
+      const ok = /^\d+$/.test(s);
+      document.getElementById("t16Out").textContent =
+        ok ? "Valid: numbers only." : "Invalid: contains non-numeric characters.";
+    });
+
+    // -----------------------------------------
+    // Task 17: Create person object (popup)
+    // -----------------------------------------
+    document.getElementById("t17Btn").addEventListener("click", () => {
+      const name = prompt("Enter name:");
+      if (name === null) return;
+
+      const ageRaw = prompt("Enter age:");
+      if (ageRaw === null) return;
+
+      const gender = prompt("Enter gender:");
+      if (gender === null) return;
+
+      const age = Number(ageRaw);
+
+      if (!name.trim() || Number.isNaN(age) || age < 0 || !gender.trim()) {
+        alert("Invalid input. Please enter a valid name, age, and gender.");
+        return;
+      }
+
+      const person = { name: name.trim(), age, gender: gender.trim() };
+      document.getElementById("t17Out").textContent = JSON.stringify(person, null, 2);
+    });
+
+    // -----------------------------------------
+    // Task 18: Display person object on webpage
+    // -----------------------------------------
+    document.getElementById("t18Btn").addEventListener("click", () => {
+      const person = {
+        name: document.getElementById("t18Name").value.trim(),
+        age: Number(document.getElementById("t18Age").value),
+        gender: document.getElementById("t18Gender").value.trim()
+      };
+
+      if (!person.name || Number.isNaN(person.age) || person.age < 0 || !person.gender) {
+        alert("Please enter a valid name, age, and gender.");
+        return;
+      }
+
+      document.getElementById("t18Out").textContent =
+        `Name: ${person.name}\nAge: ${person.age}\nGender: ${person.gender}`;
+    });
+
+    // -----------------------------------------
+    // Task 19: Stopwatch
+    // -----------------------------------------
+    let swIntervalId = null;
+    let swStartMs = 0;
+    let swElapsedMs = 0;
+
+    function swFormat(ms) {
+      const h = Math.floor(ms / 3600000);
+      ms %= 3600000;
+      const m = Math.floor(ms / 60000);
+      ms %= 60000;
+      const s = Math.floor(ms / 1000);
+      const milli = ms % 1000;
+
+      const pad2 = (n) => String(n).padStart(2, "0");
+      const pad3 = (n) => String(n).padStart(3, "0");
+      return `${pad2(h)}:${pad2(m)}:${pad2(s)}.${pad3(milli)}`;
+    }
+
+    function swRender() {
+      document.getElementById("swTime").textContent = swFormat(swElapsedMs);
+    }
+
+    function swTick() {
+      swElapsedMs = Date.now() - swStartMs;
+      swRender();
+    }
+
+    document.getElementById("swStart").addEventListener("click", () => {
+      if (swIntervalId !== null) return;
+      swStartMs = Date.now() - swElapsedMs;
+      swIntervalId = setInterval(swTick, 10);
+    });
+
+    document.getElementById("swPause").addEventListener("click", () => {
+      if (swIntervalId === null) return;
+      clearInterval(swIntervalId);
+      swIntervalId = null;
+      swElapsedMs = Date.now() - swStartMs;
+      swRender();
+    });
+
+    document.getElementById("swStop").addEventListener("click", () => {
+      if (swIntervalId !== null) {
+        clearInterval(swIntervalId);
+        swIntervalId = null;
+      }
+      swElapsedMs = 0;
+      swRender();
+    });
+
+    document.getElementById("swReset").addEventListener("click", () => {
+      swElapsedMs = 0;
+      if (swIntervalId !== null) swStartMs = Date.now();
+      swRender();
+    });
+
+    swRender();
+
+    // -----------------------------------------
+    // Task 20: Change background color on click
+    // -----------------------------------------
+    const originalBg = document.body.style.backgroundColor;
+
+    function randomColor() {
+      const n = Math.floor(Math.random() * 0xFFFFFF);
+      return "#" + n.toString(16).padStart(6, "0");
+    }
+
+    document.getElementById("t20Btn").addEventListener("click", () => {
+      const c = randomColor();
+      document.body.style.backgroundColor = c;
+      document.getElementById("t20Out").textContent = `Background changed to: ${c}`;
+    });
+
+    document.getElementById("t20Reset").addEventListener("click", () => {
+      document.body.style.backgroundColor = originalBg || "#f7f7f7";
+      document.getElementById("t20Out").textContent = "Background reset.";
+    });
+  </script>
+</body>
+</html>
